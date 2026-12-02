@@ -10,7 +10,8 @@ requires-python = ">=3.12"
 dependencies = [
     "numpy>=2.0",
     "fastapi",
-    "uvicorn[standard]"
+    "uvicorn[standard]",
+    "matplotlib"
 ]
 
 [project.optional-dependencies]
