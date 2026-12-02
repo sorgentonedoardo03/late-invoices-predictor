@@ -67,12 +67,12 @@ class LogisticRegression:
 
         return (weights_grad, bias_gradient)
 
-    def predict(self, X:np.ndarray)->np.ndarray:
+    def predict(self, X:np.ndarray, threshold = 0.5)->np.ndarray:
         if(self.w is None):
             raise RuntimeError("error: model must fit the dataset before prediction")
         if(self.w.shape[0] != X.shape[1]): # shape not valid
             raise RuntimeError("X shape is not valid with fitted data")
         y = X @ self.w + self.bias
         y = 1 / (1 + np.exp(-y) )
-        y = np.array([ 1 if  i >= 0.5 else 0 for i in y ])
+        y = np.array([ 1 if  i >= threshold else 0 for i in y ])
         return y
