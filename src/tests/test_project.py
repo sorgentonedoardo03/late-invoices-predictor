@@ -4,7 +4,7 @@ from pathlib import Path
 import numpy as np
 
 # Makes the project's source modules importable when pytest runs from the root.
-SRC_DIR = Path(__file__).resolve().parents[1] / "src" / "late-invoice-predictor"
+SRC_DIR = Path(__file__).resolve().parents[1] / "late-invoice-predictor"
 sys.path.insert(0, str(SRC_DIR))
 
 from generator import InvoicesGenerator
